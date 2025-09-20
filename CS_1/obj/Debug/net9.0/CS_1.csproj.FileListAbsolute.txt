@@ -1,0 +1,15 @@
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\bin\Debug\net9.0\CS_1.exe
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\bin\Debug\net9.0\CS_1.deps.json
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\bin\Debug\net9.0\CS_1.runtimeconfig.json
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\bin\Debug\net9.0\CS_1.dll
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\bin\Debug\net9.0\CS_1.pdb
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.GeneratedMSBuildEditorConfig.editorconfig
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.AssemblyInfoInputs.cache
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.AssemblyInfo.cs
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.csproj.CoreCompileInputs.cache
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.sourcelink.json
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.dll
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\refint\CS_1.dll
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.pdb
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\CS_1.genruntimeconfig.cache
+Z:\3 КУРС\ДИС-233.21Б\Кривилев Алексей\CS\CS_1\obj\Debug\net9.0\ref\CS_1.dll
