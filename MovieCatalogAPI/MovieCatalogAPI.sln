@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelBookAPI", "TelBookAPI.csproj", "{AC3B2C47-C47F-428F-A49E-69D0F8121F0C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieCatalogAPI", "MovieCatalogAPI.csproj", "{AC3B2C47-C47F-428F-A49E-69D0F8121F0C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

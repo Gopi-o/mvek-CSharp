@@ -1,0 +1,32 @@
+@TelBookAPI_HostAddress = http://localhost:5031
+
+### Создать фильм
+POST {{TelBookAPI_HostAddress}}/api/movies
+Content-Type: application/json
+
+{
+  "title": "Побег из Шоушенка",
+  "genre": "Драма",
+  "duration": "142",
+  "director": "Фрэнк Дарабонт"
+}
+
+### Создать фильм2
+POST {{TelBookAPI_HostAddress}}/api/movies
+Content-Type: application/json
+
+{
+  "title": "Побег из Шоушенки",
+  "genre": "Драмма",
+  "duration": "142",
+  "director": "Фрэнк Дарабонтик"
+}
+
+### Получить все фильмы
+GET {{TelBookAPI_HostAddress}}/api/movies
+
+### Получить фильмы режиссера
+GET {{TelBookAPI_HostAddress}}/api/movies/directors/Кристофер Нолан
+
+### Получить фильмы режиссера
+GET {{TelBookAPI_HostAddress}}/api/movies/directors/Фрэнк Дарабонт
