@@ -1,0 +1,28 @@
+﻿@model PhoneBookMvc.Models.Contact
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Добавить контакт</title>
+</head>
+<body>
+<h1>Добавить новый контакт</h1>
+
+<form method="post">
+    <div>
+        <label asp-for="Name">Имя</label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name"></span>
+    </div>
+        
+    <div>
+        <label asp-for="Phone">Телефон</label>
+        <input asp-for="Phone" />
+        <span asp-validation-for="Phone"></span>
+    </div>
+        
+    <button type="submit">Создать</button>
+    <a href="/Phonebook/index">Назад к списку</a>
+</form>
+</body>
+</html>
