@@ -1,0 +1,50 @@
+﻿@model List<DiaryAPI.Models.DiaryModel>
+
+@{
+    ViewData["Title"] = "Дневник";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Все записи:</title>
+</head>
+<body>
+<div class="container mt-4">
+    <h2 class="mb-4">Дневник</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="mb-3">
+        <a class="btn btn-primary" asp-controller="Diary" asp-action="Create">Создать запись</a>
+    </div>
+
+    @if (Model != null)
+    {
+        <ol class="list-group">
+            @foreach (var item in Model)
+            {
+                <li class="list-group-item">
+                    <a asp-controller="Diary" asp-action="Detail" asp-route-id="@item.Id">
+                        @item.DisplayTitle (@item.CreateTime.ToString("yyyy-MM-dd"))
+                    </a>
+                </li>
+            }
+        </ol>
+    }
+    else
+    {
+        <p class="text-muted">Записей пока нет</p>
+    }
+</div>
+</body>
+</html>
