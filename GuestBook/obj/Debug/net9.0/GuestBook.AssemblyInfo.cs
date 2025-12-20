@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GuestBook")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c83dd1b80178bdc8654b6045562fae11b0a31d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+874b6a4cb286b4bbd2fb3c0196eef0e523c16f89")]
 [assembly: System.Reflection.AssemblyProductAttribute("GuestBook")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GuestBook")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,46 @@
+﻿@model IEnumerable<GuestBook.Models.Review>
+
+@{
+    ViewData["Title"] = "Гостевая книга";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Гостевая книга</title>
+</head>
+<body>
+
+<h1>@ViewData["Title"]</h1>
+
+<p><a asp-action="Create" class="btn-primary">Оставить Новый Отзыв</a></p>
+
+<table class="table-info">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Author)</th>
+            <th>@Html.DisplayNameFor(model => model.Text)</th>
+            <th>@Html.DisplayNameFor(model => model.Created_At)</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(TD_Item => item.Author)</td>
+                <td>@(item.Text.Length > 100 ? item.Text.Substring(0, 100) + "..."  : item.Text)</td>
+                <td>@Html.DisplayFor(TD_Item => item.Created_At)</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.id">Изменить</a>
+                    <a asp-action="Details" asp-route-id="@item.id">Подробнее</a>
+                    <a asp-action="Delete" asp-route-id="@item.id">Удалить</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+</body>
+</html>

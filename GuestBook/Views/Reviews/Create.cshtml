@@ -1,0 +1,43 @@
+﻿@model GuestBook.Models.Review
+
+@{
+    ViewData["Title"] = "Создать отзыв";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Гость-книга создать отзыв</title>
+</head>
+<body>
+
+<h1>@ViewData["Title"]</h1>
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-black-50"></div>
+            
+            <div class="form-group mb-3"></div>
+            <label asp-for="Author" class="form-label"></label>
+            <input asp-for="Author" class="form-control"/>
+            <span asp-validation-for="Author" class="text-danger-emphasis"></span>
+            
+            <div class="row mb-3">
+                <label asp-for="Text" class="form-label"></label>
+                <textarea asp-for="Text" class="form-control"></textarea>
+                <span asp-validation-for="Text" class="text-danger-emphasis"></span>
+            </div>
+            
+            <div>
+                <input type="submit" class="btn btn-primary"/>
+            </div>
+            
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-action="Index">Вернуться к списку</a>
+</div>
+</body>
+</html>

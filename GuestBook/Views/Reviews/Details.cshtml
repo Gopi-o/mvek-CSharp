@@ -1,0 +1,32 @@
+﻿@model GuestBook.Models.Review
+
+@{
+    ViewData["Title"] = "Подробности отзыва";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>@ViewData["Title"]</title>
+</head>
+<body>
+<h1>@ViewData["Title"]</h1>
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(DT_item => DT_item.Author)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(DT_item => DT_item.Author)</dd>
+        
+        <dt class="col-sm-3">@Html.DisplayNameFor(DT_item => DT_item.Text)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(DT_item => DT_item.Text)</dd>
+        
+        <dt class="col-sm-3">@Html.DisplayNameFor(DT_item => DT_item.Created_At)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(DT_item => DT_item.Created_At)</dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.id">Изменить</a>
+    <a asp-action="Index">Вернуться к списку</a>
+</div>
+</body>
+</html>
