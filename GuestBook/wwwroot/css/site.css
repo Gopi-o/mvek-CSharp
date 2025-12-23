@@ -1,3 +1,44 @@
+/* site.css */
+
+:root {
+    --bs-primary: #7d9bb8;     
+    --bs-body-bg: #fdfcfb;      
+    --bs-body-color: #4a4a4a;   
+
+    --bs-success: #a3b899;   
+    --bs-danger: #e2979c; 
+    --bs-warning: #f4d35e;
+}
+
+.card {
+    border: none !important;
+    border-radius: 15px !important;
+    background-color: #ffffff;
+}
+
+.btn {
+    border-radius: 10px !important;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.shadow-sm {
+    box-shadow: 0 .125rem .5rem rgba(0,0,0,.05) !important;
+}
+
+.form-control {
+    border: 1px solid #eee !important;
+    background-color: #f9f9f9 !important;
+    border-radius: 8px !important;
+}
+
+.form-control:focus {
+    background-color: #fff !important;
+    box-shadow: 0 0 0 0.25rem rgba(125, 155, 184, 0.25) !important;
+}
+
+
+
 html {
   font-size: 14px;
 }
@@ -28,4 +69,19 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+.page-link {
+    background-color: #fdfcfb;
+    transition: transform 0.2s ease;
+}
+
+.page-link:hover {
+    transform: translateY(-2px);
+    background-color: #fff;
+}
+
+.page-item.active .page-link {
+    background-color: var(--bs-primary) !important;
+    border: none;
 }

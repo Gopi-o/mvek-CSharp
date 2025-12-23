@@ -145,7 +145,6 @@ C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\scopedcss\bundle\GuestBook.styles.css
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\scopedcss\projectbundle\GuestBook.bundle.scp.css
-C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\compressed\deomg8aic6-b9sayid5wm.gz
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\compressed\ccpjiq27u5-61n19gt1b8.gz
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\compressed\z8asr1wbp8-xtxxf3hu2r.gz
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\compressed\azh26f1085-t1cqhe9u97.gz
@@ -219,3 +218,4 @@ C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\GuestBook.pdb
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\GuestBook.genruntimeconfig.cache
 C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\ref\GuestBook.dll
+C:\Users\Студент210\Documents\temp\mvek-CSharp\GuestBook\obj\Debug\net9.0\compressed\deomg8aic6-br39mo8q1o.gz

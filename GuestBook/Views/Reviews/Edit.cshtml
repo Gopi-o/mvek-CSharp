@@ -1,56 +1,45 @@
 ﻿@model GuestBook.Models.Review
-
-
 @{
-    ViewData["Title"] = "Изменить отзыв";
+    ViewData["Title"] = "Ваш отзыв";
 }
 
-<!DOCTYPE html>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+                    <h2 class="mb-4 text-center">@ViewData["Title"]</h2>
+                    
+                    <form asp-action="@(Model?.id == 0 ? "Create" : "Edit")">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                        @if (Model?.id != 0) { <input type="hidden" asp-for="id" /> }
 
-<html>
-<head>
-    <title>@ViewData["Title"]</title>
-</head>
-<body>
+                        <div class="mb-3">
+                            <label asp-for="Author" class="form-label fw-bold"></label>
+                            <input asp-for="Author" class="form-control form-control-lg" placeholder="Как вас зовут?" />
+                            <span asp-validation-for="Author" class="text-danger small"></span>
+                        </div>
 
-<h1>@ViewData["Title"]</h1>
+                        <div class="mb-3">
+                            <label asp-for="Text" class="form-label fw-bold"></label>
+                            <textarea asp-for="Text" class="form-control" rows="5" placeholder="Ваше сообщение..."></textarea>
+                            <span asp-validation-for="Text" class="text-danger small"></span>
+                        </div>
 
-<h4>Детали:</h4>
-<div class="row">
-    <div class="col-md-6">
-        <form asp-action="Edit">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <input type="hidden"asp-for="id"/>
-            
-            <div class="row mb-3">
-                <label asp-for="Author" class="form-label"></label>
-                <input asp-for="Author" class="form-control"/>
-                <span asp-validation-for="Author" class="text-danger-emphasis"></span>
+                        @if (Model?.id != 0) {
+                            <div class="mb-3">
+                                <label asp-for="Created_At" class="form-label text-muted small"></label>
+                                <input asp-for="Created_At" class="form-control-plaintext ps-2 border rounded bg-light" readonly />
+                            </div>
+                        }
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg">Сохранить</button>
+                            <a asp-action="Index" class="btn btn-link text-secondary">Отмена</a>
+                        </div>
+                    </form>
+                </div>
             </div>
-            
-            <div class="row mb-3">
-                <label asp-for="Text" class="form-label"></label>
-                <textarea asp-for="Text" class="form-control"></textarea>
-                <span asp-validation-for="Text" class="text-danger-emphasis"></span>
-            </div>
-            
-            <div class="row mb-3">
-                <label asp-for="Created_At" class="form-label"></label>
-                <input asp-for="Created_At" class="form-control" readonly/>
-            </div>
-            
-            <div>
-                <input type="submit" value="Сохранить" class="btn btn-primary"/>
-            </div>
-            
-        </form>
+        </div>
     </div>
 </div>
-
-<div>
-    <a asp-action="Index">Вернуться к списку</a>
-</div>
-
-
-</body>
-</html>

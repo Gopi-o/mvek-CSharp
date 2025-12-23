@@ -1,32 +1,28 @@
 ﻿@model GuestBook.Models.Review
-
 @{
-    ViewData["Title"] = "Подробности отзыва";
+    ViewData["Title"] = "Просмотр отзыва";
 }
 
-<!DOCTYPE html>
-
-<html>
-<head>
-    <title>@ViewData["Title"]</title>
-</head>
-<body>
-<h1>@ViewData["Title"]</h1>
-<div>
-    <dl class="row">
-        <dt class="col-sm-3">@Html.DisplayNameFor(DT_item => DT_item.Author)</dt>
-        <dd class="col-sm-9">@Html.DisplayFor(DT_item => DT_item.Author)</dd>
-        
-        <dt class="col-sm-3">@Html.DisplayNameFor(DT_item => DT_item.Text)</dt>
-        <dd class="col-sm-9">@Html.DisplayFor(DT_item => DT_item.Text)</dd>
-        
-        <dt class="col-sm-3">@Html.DisplayNameFor(DT_item => DT_item.Created_At)</dt>
-        <dd class="col-sm-9">@Html.DisplayFor(DT_item => DT_item.Created_At)</dd>
-    </dl>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-white py-3">
+                    <h3 class="mb-0">Отзыв от <span class="text-primary">@Model.Author</span></h3>
+                </div>
+                <div class="card-body p-4">
+                    <p class="lead text-secondary" style="white-space: pre-wrap;">@Model.Text</p>
+                    <hr class="my-4">
+                    <div class="text-muted small">Опубликовано: @Model.Created_At</div>
+                </div>
+                <div class="card-footer bg-light d-flex justify-content-between py-3">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Назад к списку</a>
+                    <div>
+                        <a asp-action="Edit" asp-route-id="@Model.id" class="btn btn-warning">Изменить</a>
+                        <a asp-action="Delete" asp-route-id="@Model.id" class="btn btn-danger">Удалить</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
-<div>
-    <a asp-action="Edit" asp-route-id="@Model.id">Изменить</a>
-    <a asp-action="Index">Вернуться к списку</a>
-</div>
-</body>
-</html>

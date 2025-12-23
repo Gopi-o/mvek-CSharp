@@ -1,46 +1,55 @@
-﻿@model IEnumerable<GuestBook.Models.Review>
+﻿@model GuestBook.Models.IndexViewModel
 
-@{
-    ViewData["Title"] = "Гостевая книга";
-}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>Гостевая книга</h1>
+        <a asp-action="Create" class="btn btn-primary">Оставить отзыв</a>
+    </div>
 
-<!DOCTYPE html>
-
-<html>
-<head>
-    <title>Гостевая книга</title>
-</head>
-<body>
-
-<h1>@ViewData["Title"]</h1>
-
-<p><a asp-action="Create" class="btn-primary">Оставить Новый Отзыв</a></p>
-
-<table class="table-info">
-    <thead>
-        <tr>
-            <th>@Html.DisplayNameFor(model => model.Author)</th>
-            <th>@Html.DisplayNameFor(model => model.Text)</th>
-            <th>@Html.DisplayNameFor(model => model.Created_At)</th>
-            <th></th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach (var item in Model)
+    @if (!Model.Reviews.Any())
+    {
+        <div class="text-center py-5">
+            <p class="text-muted">Здесь пока пусто...</p>
+        </div>
+    }
+    else
+    {
+        @foreach (var item in Model.Reviews)
         {
-            <tr>
-                <td>@Html.DisplayFor(TD_Item => item.Author)</td>
-                <td>@(item.Text.Length > 100 ? item.Text.Substring(0, 100) + "..."  : item.Text)</td>
-                <td>@Html.DisplayFor(TD_Item => item.Created_At)</td>
-                <td>
-                    <a asp-action="Edit" asp-route-id="@item.id">Изменить</a>
-                    <a asp-action="Details" asp-route-id="@item.id">Подробнее</a>
-                    <a asp-action="Delete" asp-route-id="@item.id">Удалить</a>
-                </td>
-            </tr>
+            <div class="card mb-3 shadow-sm">
+                <div class="card-body">
+                    <h5 class="text-primary">@item.Author</h5>
+                    <p>@item.Text</p>
+                    <small class="text-muted">@item.Created_At.ToString("g")</small>
+                </div>
+                <div class="card-footer bg-transparent border-0 text-end">
+                    <a asp-action="Details" asp-route-id="@item.id" class="btn btn-sm btn-outline-info">Подробнее</a>
+                    <a asp-action="Edit" asp-route-id="@item.id" class="btn btn-sm btn-outline-warning">Изменить</a>
+                    <a asp-action="Delete" asp-route-id="@item.id" class="btn btn-sm btn-outline-danger">Удалить</a>
+                </div>
+            </div>
         }
-    </tbody>
-</table>
 
-</body>
-</html>
+        @if (Model.TotalPages > 1)
+        {
+            <nav>
+                <ul class="pagination justify-content-center">
+                    <li class="page-item @(Model.HasPreviousPage ? "" : "disabled")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@(Model.CurrentPage - 1)">Назад</a>
+                    </li>
+
+                    @for (int i = 1; i <= Model.TotalPages; i++)
+                    {
+                        <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                            <a class="page-link" asp-action="Index" asp-route-page="@i">@i</a>
+                        </li>
+                    }
+
+                    <li class="page-item @(Model.HasNextPage ? "" : "disabled")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@(Model.CurrentPage + 1)">Вперед</a>
+                    </li>
+                </ul>
+            </nav>
+        }
+    }
+</div>

@@ -15,12 +15,28 @@ public class ReviewsController : Controller
         _context = context;
     }
 
-    public IActionResult Index()
+    public IActionResult Index(int page = 1)
     {
+        int pageSize = 5; 
+
+        int totalItems = _context.Reviews.Count();
+
+        int totalPages = (int)Math.Ceiling(totalItems / (double)pageSize);
+
         var reviews = _context.Reviews
             .OrderByDescending(r => r.Created_At)
+            .Skip((page - 1) * pageSize) 
+            .Take(pageSize)            
             .ToList();
-        return View(reviews);
+
+        var viewModel = new IndexViewModel
+        {
+            Reviews = reviews,
+            CurrentPage = page,
+            TotalPages = totalPages
+        };
+
+        return View(viewModel);
     }
 
     public IActionResult Details(int? id)

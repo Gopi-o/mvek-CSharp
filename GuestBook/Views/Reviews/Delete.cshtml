@@ -1,39 +1,28 @@
 ﻿@model GuestBook.Models.Review
-
 @{
-    ViewData["Title"] = "Удалить отзыв";
+    ViewData["Title"] = "Просмотр отзыва";
 }
 
-<!DOCTYPE html>
-
-<html>
-<head>
-<title>@ViewData["Title"]</title>
-</head>
-<body>
-<h1>@ViewData["Title"]</h1>
-
-<h3>Ти уверен что хочешь удалить свой великолепный и самый короткий отзыв</h3>
-<div>
-    <h4>Отзыв</h4>
-    <hr/>
-    
-    <dl class="row">
-        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Author)</dt>
-        <dd class="col-sm-9">@Html.DisplayFor(model => model.Author)</dd>
-        
-        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Text)</dt>
-        <dd class="col-sm-9">@Html.DisplayFor(model => model.Text)</dd>
-        
-        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Created_At)</dt>
-        <dd class="col-sm-9">@Html.DisplayFor(model => model.Created_At)</dd>
-    </dl>
-    
-    <form asp-action="Delete">
-        <input type="hidden" asp-for="id"/>
-        <input type="submit" value="Удалить" class="btn btn-primary"/>
-        <a asp-action="Index">нет. Вернуться ко списку</a>
-    </form>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-white py-3">
+                    <h3 class="mb-0">Отзыв от <span class="text-primary">@Model.Author</span></h3>
+                </div>
+                <div class="card-body p-4">
+                    <p class="lead text-secondary" style="white-space: pre-wrap;">@Model.Text</p>
+                    <hr class="my-4">
+                    <div class="text-muted small">Опубликовано: @Model.Created_At</div>
+                </div>
+                <div class="card-footer bg-light d-flex justify-content-between py-3">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Назад к списку</a>
+                    <div>
+                        <a asp-action="Edit" asp-route-id="@Model.id" class="btn btn-warning">Изменить</a>
+                        <a asp-action="Delete" asp-route-id="@Model.id" class="btn btn-danger">Удалить</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
-</body>
-</html>
